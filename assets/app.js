@@ -41,6 +41,22 @@
     });
   };
 
+  // Some browsers reject a play() issued in the same tick as a new src.
+  // Retry once the track is ready so a single tap always starts playback.
+  const startPlayback = () => {
+    const p = audio.play();
+    if (!p || !p.catch) return;
+    p.catch(() => {
+      const retry = () => {
+        audio.removeEventListener("canplay", retry);
+        audio.removeEventListener("loadedmetadata", retry);
+        audio.play().catch(() => {});
+      };
+      audio.addEventListener("canplay", retry);
+      audio.addEventListener("loadedmetadata", retry);
+    });
+  };
+
   const load = (i, autoplay) => {
     if (i < 0 || i >= tracks.length) return;
     current = i;
@@ -49,12 +65,12 @@
     nowTitle.textContent = tracks[i].n + " · " + tracks[i].en;
     nowTime.textContent = "0:00 / 0:00";
     barLine.style.width = "0%";
-    if (autoplay) audio.play().catch(() => {});
+    if (autoplay) startPlayback();
   };
 
   const toggle = () => {
     if (current === -1) { autoChain = true; load(0, true); return; }
-    if (audio.paused) audio.play().catch(() => {});
+    if (audio.paused) startPlayback();
     else audio.pause();
   };
 
