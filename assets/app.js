@@ -41,20 +41,12 @@
     });
   };
 
-  // Some browsers reject a play() issued in the same tick as a new src.
-  // Retry once the track is ready so a single tap always starts playback.
-  const startPlayback = () => {
-    const p = audio.play();
-    if (!p || !p.catch) return;
-    p.catch(() => {
-      const retry = () => {
-        audio.removeEventListener("canplay", retry);
-        audio.removeEventListener("loadedmetadata", retry);
-        audio.play().catch(() => {});
-      };
-      audio.addEventListener("canplay", retry);
-      audio.addEventListener("loadedmetadata", retry);
-    });
+  // Setting a new src and calling play() in the same tick can be rejected as
+  // an interrupted load request. Wait until the track can play, then start it.
+  const playWhenReady = () => {
+    const go = () => { audio.play().catch(() => {}); };
+    if (audio.readyState >= 3) go();
+    else audio.addEventListener("canplay", go, { once: true });
   };
 
   const load = (i, autoplay) => {
@@ -65,12 +57,12 @@
     nowTitle.textContent = tracks[i].n + " · " + tracks[i].en;
     nowTime.textContent = "0:00 / 0:00";
     barLine.style.width = "0%";
-    if (autoplay) startPlayback();
+    if (autoplay) playWhenReady();
   };
 
   const toggle = () => {
     if (current === -1) { autoChain = true; load(0, true); return; }
-    if (audio.paused) startPlayback();
+    if (audio.paused) playWhenReady();
     else audio.pause();
   };
 
