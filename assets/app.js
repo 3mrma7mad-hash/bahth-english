@@ -77,7 +77,9 @@
     autoChain = true; load(Math.min(tracks.length - 1, current + 1), true);
   });
 
-  document.querySelectorAll("[data-track]").forEach((b) => {
+  // Only buttons start playback: the section wrapper also carries data-track,
+  // so a click on its button bubbles up and would toggle the track straight off.
+  document.querySelectorAll("button[data-track]").forEach((b) => {
     b.addEventListener("click", () => {
       const t = b.dataset.track;
       if (t === "all") { autoChain = true; load(0, true); return; }
