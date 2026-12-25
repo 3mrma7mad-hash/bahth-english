@@ -79,8 +79,14 @@
 
   // Only buttons start playback: the section wrapper also carries data-track,
   // so a click on its button bubbles up and would toggle the track straight off.
+  let lastClickAt = 0;
   document.querySelectorAll("button[data-track]").forEach((b) => {
     b.addEventListener("click", () => {
+      // A single tap can arrive as two click events on some drivers and touch
+      // stacks; the second one would toggle the track straight back off.
+      const now = Date.now();
+      if (now - lastClickAt < 400) return;
+      lastClickAt = now;
       const t = b.dataset.track;
       if (t === "all") { autoChain = true; load(0, true); return; }
       autoChain = true;
