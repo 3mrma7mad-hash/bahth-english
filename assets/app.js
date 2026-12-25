@@ -27,13 +27,13 @@
     btnPlay.innerHTML = playing
       ? '<span class="ico-pause"></span>'
       : '<span class="ico-play"></span>';
-    btnPlay.setAttribute("aria-label", playing ? "إيقاف مؤقت" : "تشغيل");
+    btnPlay.setAttribute("aria-label", playing ? "Pause" : "Play");
     document.querySelectorAll("[data-track]").forEach((b) => {
       const on = playing && Number(b.dataset.track) === current;
       b.classList.toggle("playing", on);
       if (b.dataset.role === "sec") {
         const lbl = b.querySelector(".lbl");
-        if (lbl) lbl.textContent = on ? "شغّال دلوقتي" : "اسمع الشرح";
+        if (lbl) lbl.textContent = on ? "Playing now" : "Play narration";
       }
     });
     document.querySelectorAll(".section").forEach((s) => {
@@ -46,7 +46,7 @@
     current = i;
     audio.src = tracks[i].src;
     dock.classList.add("up");
-    nowTitle.textContent = tracks[i].n + " · " + tracks[i].ar;
+    nowTitle.textContent = tracks[i].n + " · " + tracks[i].en;
     nowTime.textContent = "0:00 / 0:00";
     barLine.style.width = "0%";
     if (autoplay) audio.play().catch(() => {});
@@ -91,7 +91,7 @@
   audio.addEventListener("loadedmetadata", () => {
     const d = audio.duration || 0;
     const el = document.querySelector('.section[data-track="' + current + '"] .len');
-    if (el && d) el.textContent = fmt(d) + " دقيقة";
+    if (el && d) el.textContent = fmt(d) + " · English narration";
   });
   audio.addEventListener("ended", () => {
     if (autoChain && current < tracks.length - 1) load(current + 1, true);
