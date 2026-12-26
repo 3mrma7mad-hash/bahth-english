@@ -258,3 +258,9 @@ footer .fine{font-size:11.5px;color:var(--fg-faint);margin-top:16px;max-width:60
 
 /* keep the followed section clear of the sticky top bar */
 article,section{scroll-margin-top:84px}
+
+/* phone: comfortable touch targets */
+@media (max-width:900px){
+  .chip{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .rate,.player .rate{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+}
