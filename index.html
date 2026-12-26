@@ -16,6 +16,39 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23100f0d'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23c98f4b' text-anchor='middle'>إ</text></svg>">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+.obj{list-style:none;margin:14px 0 22px;padding:0}
+.obj li{position:relative;padding-left:18px;margin-bottom:10px}
+.obj li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.45}
+.plan,.reflect,.res{margin:26px 0 0;padding:16px 18px;border-left:2px solid currentColor;background:rgba(0,0,0,.03)}
+.plan h3,.res h3,.reflect h3{margin:0 0 8px;font-size:.86em;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.res ul{margin:8px 0 0;padding-left:18px}
+.doc-table{width:100%;border-collapse:collapse;font-size:.92em;margin:16px 0}
+.doc-table th,.doc-table td{border-bottom:1px solid rgba(0,0,0,.14);padding:8px 6px;text-align:left;vertical-align:top}
+@media print{@page{size:A4;margin:14mm 12mm}.plan,.res,.reflect{break-inside:avoid}}
+</style>
+<style>
+@media print{
+ @page{size:A4;margin:14mm 12mm}
+ html,body{background:#fff!important;color:#141414!important}
+ .masthead,.toc,.facts,.cta-row,.guide,.audio-row,.dock,.player,button{display:none!important}
+ .hero{max-width:none!important}
+ .hero .label{color:#7a5c1e!important}
+ .hero{padding:0 0 8mm!important;background:#fff!important;color:#141414!important;border-bottom:1px solid #bbb}
+ .hero h1,.hero p,.hero .lede{color:#141414!important}
+ .section{padding:0!important;margin:0 0 6mm!important;break-before:page;page-break-before:always;background:#fff!important;color:#141414!important}
+ .section:first-of-type{break-before:auto;page-break-before:auto}
+ .section-head,.plate,.label,h2,h3,p,li,td,th,blockquote{color:#141414!important;background:transparent!important}
+ h2{font-size:15pt;line-height:1.35;margin:0 0 3mm}
+ h3{font-size:11pt;margin:5mm 0 1.5mm}
+ p,li{font-size:10.4pt;line-height:1.75;text-align:justify;margin:0 0 2.6mm}
+ .plan,.res,.reflect{border-left:1px solid #999!important;background:#f7f7f5!important;padding:3mm 4mm!important;break-inside:avoid}
+ .doc-table th,.doc-table td{border:1px solid #ccc!important;font-size:9pt}
+ blockquote{border-right:2px solid #999!important}
+ a{color:#141414!important;text-decoration:none}
+ .sources li{break-inside:avoid;font-size:9pt}
+}
+</style>
 </head>
 <body>
 
@@ -62,10 +95,6 @@
     <ol><li><a href='#intro'><span class='n'>01</span><span class='ar'>المقدمة</span><span class='en'>Introduction</span></a></li><li><a href='#materials'><span class='n'>02</span><span class='ar'>المواد التعليمية</span><span class='en'>Learning materials across generations</span></a></li><li><a href='#methods'><span class='n'>03</span><span class='ar'>طرق التدريس</span><span class='en'>Teaching methods</span></a></li><li><a href='#access'><span class='n'>04</span><span class='ar'>فرص الالتحاق</span><span class='en'>Access to schooling</span></a></li><li><a href='#activities'><span class='n'>05</span><span class='ar'>الأنشطة المدرسية</span><span class='en'>School activities</span></a></li><li><a href='#exams'><span class='n'>06</span><span class='ar'>الامتحانات والتقييم</span><span class='en'>Examinations and assessment</span></a></li><li><a href='#analysis'><span class='n'>07</span><span class='ar'>التحليل والنتائج</span><span class='en'>Analysis, results, recommendations</span></a></li></ol>
   </nav>
 
-  <div class="timeline">
-    <div class="label">Four dates that frame the story</div>
-    <div class="track"><div class='node'><div class='yr'>1800s</div><div class='txt'>A kuttab day: a wooden board, a reed pen, a voice, and nothing to carry home.</div></div><div class='node'><div class='yr'>1981</div><div class='txt'>Education Law No. 139 makes pre-university schooling free and basic education compulsory from six.</div></div><div class='node'><div class='yr'>2018</div><div class='txt'>Education 2.0 starts: a competency-based curriculum, digital content and computer-based tests.</div></div><div class='node'><div class='yr'>2026</div><div class='txt'>The Egyptian Baccalaureate assesses the whole year: a project, monthly tests, behaviour and attendance.</div></div></div>
-  </div>
 
   <main>
     
@@ -76,7 +105,7 @@
       <div class="label">Why this question</div>
       <h2>Introduction</h2>
       
-      <p class='subq'>What would a school museum need to show to explain changes in Egyptian students&#x27; lives since their grandparents&#x27; generation?</p>
+      
     </div>
   </div>
   <div class="audio-row">
@@ -88,15 +117,22 @@
   <div class="body prose">
     <p class='lead'>Almost every Egyptian family can tell the same story three times. A grandfather learned to write on a wooden board that he wiped clean every morning. His daughter queued at the school gate in September for a stack of textbooks she did not have to pay for. Her son now opens a tablet on the same desk. Three generations, one country, and almost nothing in that sentence stayed the same.</p>
 
-<p>Our group chose this subject because school is the one institution that nearly every Egyptian passes through, and because the change inside it is easy to miss while you are inside it. The question our project answers is the one written on our research form:</p>
+
 
 <blockquote class="rq">What would a school museum need to show to explain changes in Egyptian students' lives since their grandparents' generation?</blockquote>
 
-<p>The question is unusual, and that is why we kept it. A museum forces a choice. If a visitor can only walk through five rooms, then everything that cannot be seen, touched or heard in those five rooms has to be left out, and whatever survives that cut is the real answer. Writing an essay about "change" would have let us keep every idea we liked. Building a museum does not.</p>
 
+
+<h3>What we set out to do</h3>
+<ul class="obj">
+<li>Follow one concrete change in Egyptian schooling per member, from the grandparents' generation to 2026.</li>
+<li>Test each change against a document that publishes its own numbers, and mark the places where no document does.</li>
+<li>Turn the five findings into something a visitor can walk through, because a museum forces the choice that an essay avoids.</li>
+<li>State plainly what documents cannot answer instead of filling the gap with opinion.</li>
+</ul>
 <h3>How we divided the work</h3>
 
-<p>Five members took one axis each, and each axis answers one sub-question from the research plan:</p>
+
 
 <table class="axes">
   <thead><tr><th>Member</th><th>Axis</th><th>Sub-question</th></tr></thead>
@@ -113,7 +149,7 @@
 
 <p>The English textbook, Grade 2, Unit 1 «Echoes of the Past», is our base source, because it is the version of this history the Ministry expects us to know and because our teacher approved it. Around it we used documents that publish their own numbers: the UNESCO Institute for Statistics country profile, World Bank education writing on Egypt, UNICEF Egypt reports and its 2024 situation analysis, the Education Law No. 139 of 1981, the Ministry's statement on the 2026 Baccalaureate assessments, one peer-reviewed article on nineteenth-century Egyptian schooling, and Britannica for background. Where a figure came from a news report of an official study rather than from the study itself, we say so in the text.</p>
 
-<p>We followed one rule while collecting: a number is only used if we can name the body that produced it. That rule cost us some attractive sentences. Several websites give a precise year for when free textbooks reached every village, and none of them shows where the year comes from, so the date stays open in this paper and appears in our recommendations as a question for our teacher.</p>
+
 
 <h3>What this study cannot do</h3>
 
@@ -142,15 +178,18 @@
 
 <p>Printed textbooks arrived in Egypt with the modern schools of the nineteenth century, and they arrived together with a new idea: that the school, not the family, supplies what a student needs. That idea became law much later. Article 3 of the Education Law No. 139 of 1981 states that pre-university education in state schools is free for all citizens and that pupils may not be charged fees for the educational services given to them. Textbooks are issued through the school. The change is easy to underestimate because it looks administrative, but it moved a real cost off a family's kitchen table. Before it, whether a boy had a book depended on his father's income. After it, the state carried the book.</p>
 
-<p>The weight of the change shows up in ordinary objects. By the 1990s a secondary student carried five or six textbooks, a set of exercise books, a geometry set and a folder of photocopied sheets, and complained about the bag. Our parents' school photographs show the same thing: rows of pupils behind desks that are covered with paper. A century earlier the same child would have carried one board.</p>
+
 
 <p>Digital material is the third layer, and it is the one our own generation can describe from the inside. The Education 2.0 reform, launched in 2018, introduced a competency-based curriculum supported by digital content, hand-held devices for students, in-class coaching and computer-based tests, and it was rolled out grade by grade rather than all at once. In practice, a Grade 2 student in 2026 may revise from a printed book, a PDF sent to a family phone, a recorded lesson and a Ministry platform, all in the same week. None of these replaced the others.</p>
 
-<p>That is the finding we did not expect. It would be neat to say that paper gave way to screens, and it is not true. Walk into a secondary classroom today and you will still find notebooks, photocopies and the small booklets sold outside school for revision. The screen added a second surface for study; it did not remove the first. What did change is who can reach the material and how fast. A lesson missed on Sunday can be recovered from a phone on Monday, which was impossible in 1985 and unnecessary in 1955, when the lesson existed only in the room.</p>
 
-<p>Two gaps remain in this axis. The first is a date: sources agree that state textbooks became free, and they do not agree on the year the practice reached all schools, so we have written the law and left the year open. The second is use: no source we found measures how many Egyptian classrooms actually work from digital material every week, as opposed to having access to it. Access is countable, use is not.</p>
 
-<div class='exhibit'><div class='tag'>المعروض · Exhibit</div><h3>What the museum should put on the shelf</h3>
+
+
+<div class="plan"><h3>Plan and tool</h3><p>My plan was to compare the same object across three generations: the board, the printed textbook and the tablet. I used the textbook chapter, Article 3 of the 1981 law and the Education 2.0 documents, and the tool is documentary analysis. No interview was permitted at this stage, so every sentence in this section rests on a published text rather than on a memory.</p></div>
+<div class="res"><h3>Results</h3><ul><li>The material of learning moved from reusable and cheap, to supplied and free, to layered: paper and screen used in the same week.</li><li>The screen added a second surface for study; it did not remove the first, and what changed most is who can reach the material and how fast.</li></ul></div>
+<div class="reflect"><h3>Reflection</h3><p>I expected to write the story of paper giving way to screens, and the evidence refused it. My grandfather's board cost nothing to reuse; my textbook cost my family nothing because the state paid; my tablet costs both. Writing this section taught me to check an assumption against an object before I build an argument on it.</p></div>
+<h3>What the museum should put on the shelf</h3>
 
 <p>A single shelf, with a wooden tablet at one end and a school tablet at the other, and a card between them that asks the visitor one question: what can you do with each of these that you cannot do with the other? The board allows repetition and nothing else, which is exactly what memorising needs. The screen allows a page, a video, a test and a message to arrive at once, which is exactly what a modern curriculum assumes. Visitors who answer the card are already doing the analysis we did in this section.</p></div>
   </div>
@@ -177,15 +216,18 @@
 
 <p>The nineteenth century brought a second model without removing the first. Under Muhammad Ali and the three pashas who followed him, Egypt built military, technical and civil schools, imported foreign instructors, and sent students abroad on missions. The academic article we used, published in <em>Cogent Arts &amp; Humanities</em> in 2023, follows that reform through the reigns of Abbas I, Said I and Ismail between 1848 and 1879, and it makes two points that matter for our question. The first is that this modernisation was tied to the ruler and to a small elite, so it changed the education of a few thousand people while most children stayed in the kuttab. The second is that the reform depended on the preparation of teachers and on new school models more than on new buildings. A school with a European plan and an untrained master taught exactly as before.</p>
 
-<p>Through most of the twentieth century the classroom settled into the form our parents recognise: one teacher at the front, forty or more pupils in rows, a syllabus that moves at one speed, and a written record on the board that pupils copy. This was a real advance, because it made schooling standard and repeatable across the country. It also fixed the teacher's role as the only source in the room.</p>
+
 
 <p>The Education 2.0 reform, launched in 2018, was designed to change that role. Its curriculum is competency-based and student-centred, and it asks pupils to work in groups, discuss, present and be assessed on skills rather than on the amount they can repeat. World Bank education writers describe the reform as moving away from rote memorisation, and it brought coaching for teachers inside the school day, which is the part that matters most: a new curriculum fails if the teacher is not trained to teach it.</p>
 
 <p>The old method has not gone away, and the reason is arithmetic. UNICEF's Egypt education pages still describe teaching styles that can be rigid, pupil participation that is not encouraged enough, and corporal punishment that is still used. Class size explains part of it. A Ministry study carried out with UNICEF and reported in May 2026 found that classroom density in primary schools fell from sixty-three pupils per classroom in 2023/24 to forty-one in 2025/26. Forty-one is an improvement and still a number at which recitation is the cheapest way to check whether a lesson landed. When a teacher has one hour and forty pupils, asking the class to repeat is rational, and no reform document changes that.</p>
 
-<p>Families add a parallel system. Because a mark decides what happens next, and because the mark is high, private tutoring has become a second school that runs after the first one closes. Our sources describe it as a consequence of assessment pressure rather than of bad teaching, and that reading fits what we see around us: the same teacher, the same method, a smaller room and a fee.</p>
 
-<div class='exhibit'><div class='tag'>المعروض · Exhibit</div><h3>What the museum should put in the room</h3>
+
+<div class="plan"><h3>Plan and tool</h3><p>My plan was to describe what a lesson looked like in each period and to ask what changed the shape of the room rather than the building. I used the Cogent Arts &amp; Humanities article on nineteenth-century reform, World Bank writing on Education 2.0 and UNICEF's pages on teaching style. The tool is documentary analysis.</p></div>
+<div class="res"><h3>Results</h3><ul><li>Three methods followed one another without replacing one another: recitation, the standard classroom, and the competency-based lesson.</li><li>The method changed where teachers were trained, not where buildings were built, and class size explains why recitation survives.</li></ul></div>
+<div class="reflect"><h3>Reflection</h3><p>I came in believing that old methods survive because teachers resist change. The class-size figure made me less sure: with one hour and forty pupils, asking the class to repeat is a rational choice, not a lazy one. I now read a method as an answer to a constraint before I judge it.</p></div>
+<h3>What the museum should put in the room</h3>
 
 <p>Two chairs. One faces the visitor, alone, as the master's chair did. The other is a bench for five pupils working on one sheet. Between them, a wall text with a single sentence from this section: the method changed most where teachers were trained, not where buildings were built. It is the conclusion Mohamed Abdou reached from his own evidence, and it is the reason the room is arranged as furniture rather than as documents.</p></div>
   </div>
@@ -208,17 +250,20 @@
     <span class="len">1:54 · English narration</span>
   </div>
   <div class="body prose">
-    <p class='lead'>The fastest way to see the change is one line of statistics. In Egypt in 2024, the adult literacy rate, which counts everyone aged fifteen and over, was 80.4 per cent, while the youth literacy rate for people aged fifteen to twenty-four was 96.5 per cent. Those two numbers are almost the same measurement taken from two generations. The grandparents of a student in our class are in the first figure; that student is in the second.</p>
+    
 
 <p>The same data, published by the UNESCO Institute for Statistics, shows how the gap closed for girls. Among adults, 74.7 per cent of women are literate against 85.8 per cent of men, a difference of more than eleven points. Among young people the difference is 96.4 per cent against 96.5, which is to say that the gap has closed within one generation. It did not close at the same time for everyone: girls' access rose later than boys' and faster once it began, and any family photograph of a 1970s classroom shows the result, with a handful of girls in a room full of boys.</p>
 
 <p>Enrolment tells the same story in a different unit. Egypt's 2021 household survey, reported by UNICEF in its 2024 situation analysis, found a primary net attendance rate of 93 per cent for children aged six to eleven, 83 per cent for preparatory age and 76 per cent for children aged fifteen to seventeen. Secondary attendance is where inequality returns: 69 per cent among the poorest fifth of families against 87 per cent among the richest fifth. UNICEF's 2025 annual report puts the number of children still out of school at 1.4 million, and describes the whole system as the largest in the Middle East and North Africa, with more than twenty-one million students.</p>
 
-<p>Two laws sit behind the numbers. The Constitution and the Education Law No. 139 of 1981 make basic education a right that the state must provide and make pre-university education in state schools free. Compulsory schooling from the age of six turned a family decision into a legal duty. What the law could not do is put a school within walking distance of every village child, or keep a fourteen-year-old in class when his family needs his wage.</p>
 
-<p>So the honest answer to Youssef's sub-question is that access stopped being mainly a legal question and became a question of place and income. A child in a village in Upper Egypt and a child in a city district are both covered by the same article of the same law, and their chances are not the same. This is also the axis where our documentary evidence is weakest. Attendance rates tell us who was counted on a given day; they do not tell us who was absent because the school was far, who left after preparatory school to work, or what a family gave up to keep a daughter in class. Those are exactly the questions our interviews would have answered.</p>
 
-<div class='exhibit'><div class='tag'>المعروض · Exhibit</div><h3>What the museum should put on the wall</h3>
+
+
+<div class="plan"><h3>Plan and tool</h3><p>My plan was to measure access with the series that exist rather than with impressions: adult against youth literacy, then net attendance by age and by wealth. The sources are the UNESCO Institute for Statistics profile, UNICEF's 2024 situation analysis and the 1981 law. The tool is analysis of published statistics.</p></div>
+<div class="res"><h3>Results</h3><ul><li>The literacy gap between the grandparents' generation and ours is about sixteen points, and the gap between girls and boys has closed within one generation.</li><li>Inequality now appears at secondary level, where attendance is 69 per cent in the poorest fifth of families against 87 per cent in the richest.</li></ul></div>
+<div class="reflect"><h3>Reflection</h3><p>Two numbers did most of the work in this axis: 80.4 and 96.5. Putting them side by side turned a vague story about progress into a measurement I could defend. I also learned where my evidence stops: a rate tells me who was counted, and nothing about the girl who left after preparatory school.</p></div>
+<h3>What the museum should put on the wall</h3>
 
 <p>A wall of two numbers, printed large: 80.4 and 96.5, with the words <em>their grandparents</em> under the first and <em>them</em> under the second. Beside it, a map with the poorest fifth of families marked, and a school gate that is only half open. Visitors walk through the half-open gate to enter the next room, which is the only part of the museum where we ask the body to do something instead of the eye.</p></div>
   </div>
@@ -245,13 +290,16 @@
 
 <p>The modern school invented the afternoon. Physical education, art, music, the school broadcast, the morning assembly, the scouts, the clubs, the science fair, the trip, the student union: these arrived with the school as an institution and became part of what a school is expected to provide. They were not decoration. A school broadcast teaches a pupil to speak to an audience; a scout camp teaches a group to organise itself; a sports team gives a pupil a reason to come to school on a morning when his marks are low. The modern Egyptian school states this in its own paperwork: school activity is assessed, and the performance record that now counts towards a student's result includes behaviour, attendance and classroom participation as marks rather than as remarks.</p>
 
-<p>International organisations have pushed in the same direction. UNICEF Egypt works on life skills and citizenship education and treats them as part of curriculum reform rather than as an extra, and its 2019–2030 education strategy for the country sets learning and skills as the centre of the reform. When a system decides that a pupil should leave school able to cooperate, speak and solve a problem, the activity period stops being optional.</p>
 
-<p>The gap between the policy and the timetable is the finding of this axis. In a school under exam pressure, the activity period is the first thing given away for revision, and the teacher who gives it away is not being lazy; he is protecting his pupils from the thing that decides their future. Facilities widen the gap. A school with a hall, a pitch and a laboratory can run four activities at once, while a village school with a yard has one. Add the distance between home and school, and the afternoon belongs to whoever can afford the bus.</p>
 
-<p>There is also a change nobody writes down: activities moved from the school to the phone. A pupil in 2026 who wants to learn to edit video, draw or play an instrument does not need the school club for it. He needs a connection and a screen. That is a real widening of opportunity and a real loss of the one thing a club gives that a screen cannot, which is a group of people in the same room doing the same thing badly until they get better.</p>
 
-<div class='exhibit'><div class='tag'>المعروض · Exhibit</div><h3>What the museum should put in the case</h3>
+
+
+
+<div class="plan"><h3>Plan and tool</h3><p>My plan was to compare what filled a school day in each period, and to separate what the system promises from what a school can actually run. I used the textbook chapter, UNICEF's life-skills and citizenship work and its 2019–2030 strategy, and the performance record that now marks behaviour and participation. The tool is documentary analysis.</p></div>
+<div class="res"><h3>Results</h3><ul><li>The modern school invented the afternoon: sport, art, the broadcast, the scouts and the clubs arrived with the institution and are now assessed.</li><li>The activity period is the first thing given away under exam pressure, and facilities decide how much of it a school can offer.</li></ul></div>
+<div class="reflect"><h3>Reflection</h3><p>I assumed activities were decoration around the real work of lessons. Following them showed me they teach what a written test cannot: a pupil who runs a broadcast has spoken to an audience. What I could not settle is how much of the afternoon now happens on a phone instead of in a school yard.</p></div>
+<h3>What the museum should put in the case</h3>
 
 <p>A glass case with four objects: a scout scarf, the microphone of a school broadcast, a sports medal and a drawing signed by a pupil. Under each one, a card naming the year it was used and the school it came from. The card that matters most is the last one, which asks the visitor to write what he did on a Thursday afternoon at school, and gives him a pencil and a square of paper to do it on.</p></div>
   </div>
@@ -278,15 +326,18 @@
 
 <p>Written examinations arrived with the modern school, and with them a new object: the mark. Once a result could be written down, compared and published, it could be used to select. In Egypt the selection became a single, national, high-stakes examination at the end of secondary school, and its result decides which university a student may enter. That one fact explains more about Egyptian schooling than any curriculum document, because it tells a family what to optimise. If a place at university depends on a mark, then the rational response is to memorise what the examiner will ask, and to buy extra teaching after school hours.</p>
 
-<p>Technology changed the mechanics of the examination without touching its logic. Multiple-choice papers marked by optical scanning made the marking faster and, in some subjects, made the questions narrower. Computer-based testing, which the Education 2.0 reform introduced alongside its digital content, moved the same questions onto a screen. In each case the instrument changed and the pressure did not.</p>
+
 
 <p>The change that does touch the logic is recent, and it is the system our own class is sitting in. Under the Egyptian Baccalaureate, the mark is no longer produced in one week in June. It is assembled across the year from a project worth 15 marks, weekly assessment worth 20, homework and classwork worth 15, behaviour and attendance worth 10, and monthly assessments worth 20 plus 20, and a student must complete 60 per cent of the weekly and monthly assessments to be allowed into the first attempt. That first attempt is held in May, and a second attempt is offered in July at a fee of 200 Egyptian pounds per subject, according to the Ministry of Education and Technical Education's statement of 17 August 2026.</p>
 
-<p>Read the list again and notice what it does. A student is now assessed on a project he builds over weeks, on his behaviour, on whether he did the homework, and on a monthly test that arrives while the material is still fresh. Assessment has moved from an event to a record. The stakes did not move: the total still decides. But the student who fails one month now has a way back into the year, and the student who is silent in class now loses marks for it. The Ministry's own numbers give the scale of the change in the other direction as well: performance inside school is now worth more than a single examination, and the second attempt costs money rather than a whole year.</p>
 
-<p>What has not been solved is the oldest problem in this axis. An assessment measures what it is built to measure. A written test measures what a student can produce under time pressure on paper, and it is very good at that. It is poor at measuring whether a student can design an experiment, run a group or explain an idea to someone who did not understand it, which is why the new record includes a project and classroom work. Whether the new record measures those things better is a question we cannot answer from documents. It will be answered by our own results.</p>
 
-<div class='exhibit'><div class='tag'>المعروض · Exhibit</div><h3>What the museum should put in the frame</h3>
+
+
+<div class="plan"><h3>Plan and tool</h3><p>My plan was to follow the instrument of assessment from the oral recitation to the record card, and to ask what each instrument rewards. I used the textbook chapter, the Ministry's statement of 17 August 2026 on the Baccalaureate rules and UNICEF's reporting on learning outcomes. The tool is documentary analysis.</p></div>
+<div class="res"><h3>Results</h3><ul><li>Assessment moved from an event to a record: a project, weekly and monthly marks, homework, behaviour and attendance, with 60 per cent of the assessments required to sit the first attempt.</li><li>The stakes did not move. The total still decides, and a second attempt now costs 200 pounds per subject rather than a whole year.</li></ul></div>
+<div class="reflect"><h3>Reflection</h3><p>I am sitting inside the system I was describing, which made it harder to see. Writing the weights on one line showed me that my own behaviour in class is now worth marks, and that the mark has been spread across a year without becoming less decisive. I finished this axis less comfortable than I started it.</p></div>
+<h3>What the museum should put in the frame</h3>
 
 <p>Two sheets of paper behind glass. The first is one examination paper from the old system, a single sheet that decided a year. The second is the record card of a 2026 student, filled in month by month. The caption is the sentence from this section that we think a visitor will remember: the examination moved from a week to a year, and the mark stayed.</p></div>
   </div>
@@ -315,13 +366,11 @@
 
 <p><strong>Expansion came before quality.</strong> Access is now close to universal at primary level and literacy has risen from one generation to the next by sixteen points. Learning outcomes have not kept pace. UNICEF, citing the TIMSS 2015 and PIRLS 2016 results, reports that more than half of Egyptian students did not reach even the low benchmark in the international assessments: 69 per cent of Grade 4 pupils in reading, 53 per cent of Grade 8 pupils in mathematics and 58 per cent in science. A system that multiplies the number of pupils without changing the method multiplies the same weakness. This is why the reform that matters most in our evidence is teacher training, which is the least photogenic item in the whole project.</p>
 
-<p><strong>Change reaches cities first.</strong> Every axis shows the same geography. Modern schools began in Cairo and Alexandria and reached villages decades later. Girls' access rose in towns before it rose in the countryside. Secondary attendance is 87 per cent in the richest fifth of families and 69 per cent in the poorest. The sources disagree about the dates, and the disagreement is itself a finding: a system-wide date hides a village-level delay of twenty or thirty years, and the people who could give the real dates are the grandparents we were not yet allowed to interview.</p>
 
-<p><strong>The tools changed faster than the teaching.</strong> A tablet in a class of forty-one pupils taught by dictation is a printing press in a kuttab. The device arrives, the method waits. Every source we read that describes a genuine improvement describes it in terms of what the teacher does differently, not in terms of what the school owns.</p>
 
-<h3>Where the sources agree and where they do not</h3>
 
-<p>They agree on direction. All of them describe schooling that moved from the kuttab to free public schools, from recitation to participation, from a small minority to more than twenty-one million students, and from paper to a mix of paper and screen. They disagree on speed and on dates, and the disagreement is systematic: statistical series measure the country, while historical writing measures the cities where the schools were. They also share one silence. Every document we used describes the system, and none of them describes how a student felt inside it. Our individual forms say this in different words, and it is the reason the museum we propose is built around testimony.</p>
+
+
 
 <h3>Results: the museum in five rooms</h3>
 
@@ -337,7 +386,7 @@
 
 <p><strong>Room five, the mark.</strong> One old examination paper and one 2026 record card behind glass, with the caption that the examination moved from a week to a year and the mark stayed.</p>
 
-<p><strong>The booth.</strong> At the centre, a listening booth with headphones and a wall of empty slots. Each slot is a grandparent's voice: two minutes on what a school day was like. Our documents could not fill those slots, and pretending otherwise would have been the easiest mistake in this project.</p>
+
 
 <h3>Recommendations</h3>
 
@@ -347,9 +396,9 @@
 
 <p>Third, photograph the objects while they still exist. A grandfather's board, an exercise book from the 1980s, a 1990s textbook with a pupil's name inside the cover: in ten years these will be in no archive at all.</p>
 
-<p>Fourth, keep the museum bilingual. The visitors will be the school's own pupils, and an exhibit that only speaks English will be read by the teacher and skipped by everyone else.</p>
 
-<p>Fifth, show the gap as well as the progress. A museum that ends with rising enrolment teaches a visitor that the story is finished. Ending with the 1.4 million children still out of school teaches him why the next room is needed.</p>
+
+
 
 <h3>Conclusion</h3>
 
@@ -358,6 +407,22 @@
 </section>
 
     
+<section class="section" id="appendix">
+  <h2>Appendix: the evidence behind each claim</h2>
+  <p>Every finding in this paper rests on a document we opened. This table lists the claim, the evidence, the source number and how directly it applies.</p>
+  <table class="doc-table"><thead><tr><th>Claim</th><th>Evidence</th><th>Source</th><th>How direct</th></tr></thead><tbody>
+  <tr><td>State textbooks are supplied free of charge</td><td>Article 3, Education Law No. 139 of 1981</td><td>[11]</td><td>Direct</td></tr>
+  <tr><td>Digital content and computer-based tests arrived with Education 2.0 in 2018</td><td>World Bank Education description of the reform</td><td>[4]</td><td>Direct</td></tr>
+  <tr><td>Classroom density fell from 63 to 41 pupils</td><td>Ministry study with UNICEF, reported May 2026</td><td>[5]</td><td>Direct, as reported</td></tr>
+  <tr><td>Adult literacy 80.4 per cent, youth literacy 96.5 per cent</td><td>UNESCO Institute for Statistics country profile</td><td>[2]</td><td>Direct</td></tr>
+  <tr><td>Secondary attendance 69 per cent poorest fifth, 87 per cent richest fifth</td><td>UNICEF 2024 situation analysis, 2021 household survey</td><td>[6]</td><td>Direct</td></tr>
+  <tr><td>1.4 million children out of school</td><td>UNICEF Annual Report 2025, citing Ministry EMIS data</td><td>[7]</td><td>Direct, as reported</td></tr>
+  <tr><td>More than half of pupils below the low benchmark</td><td>TIMSS 2015 and PIRLS 2016, cited by UNICEF</td><td>[5]</td><td>Partial: international tests, not our own</td></tr>
+  <tr><td>Baccalaureate weights and the 200 pound second attempt</td><td>Ministry statement, 17 August 2026</td><td>[12]</td><td>Direct</td></tr>
+  </tbody></table>
+  
+</section>
+
 <section class="section sources-sec" id="sources">
   <div class="section-head">
     <div class="plate">08</div>
@@ -375,7 +440,7 @@
   <footer>
     <div class="row">
       <div class="ar">إيد واحدة · السرو الثانوية بنين · إدارة السرو التعليمية</div>
-      <div class="en">Mr. Morshed ALattar · December 2026</div>
+      <div class="en">English · Unit 1 Echoes of the Past · December 2026</div>
     </div>
     <div class="fine">Figures are reported as published by the body that produced them. Where a figure comes from a news report of an official study, the report is named in the text. Audio narration: English explanation of each section, recorded by the group.</div>
   </footer>
