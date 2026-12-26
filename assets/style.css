@@ -65,7 +65,7 @@ a:hover{color:var(--brass)}
   font-family:var(--ar);direction:rtl;font-size:clamp(1.25rem,5.4vw,1.7rem);
   color:var(--fg);margin-top:26px;font-weight:300;
 }
-.hero .ar-line span{display:block;font-size:12px;color:var(--fg-faint);letter-spacing:.05em;margin-top:6px;font-weight:400}
+.hero .ar-line span{display:block;font-size:13.5px;line-height:1.9;color:var(--fg-dim);letter-spacing:.03em;margin-top:6px;font-weight:400}
 
 .facts{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;
