@@ -23,6 +23,8 @@
     return m + ":" + String(r).padStart(2, "0");
   };
 
+  const fmtDur = (s) => fmt(Math.round(s));
+
   const setIcons = (playing) => {
     btnPlay.innerHTML = playing
       ? '<span class="ico-pause"></span>'
@@ -102,12 +104,12 @@
     const d = audio.duration || 0;
     const p = d ? (audio.currentTime / d) * 100 : 0;
     barLine.style.width = p.toFixed(2) + "%";
-    nowTime.textContent = fmt(audio.currentTime) + " / " + fmt(d);
+    nowTime.textContent = fmt(audio.currentTime) + " / " + fmtDur(d);
   });
   audio.addEventListener("loadedmetadata", () => {
     const d = audio.duration || 0;
     const el = document.querySelector('.section[data-track="' + current + '"] .len');
-    if (el && d) el.textContent = fmt(d) + " · English narration";
+    if (el && d) el.textContent = fmtDur(d) + " · English narration";
   });
   audio.addEventListener("ended", () => {
     if (autoChain && current < tracks.length - 1) load(current + 1, true);
@@ -145,6 +147,20 @@
       for (var i = 0; i < all.length; i++) {
         var v = all[i].getAttribute('data-src') || all[i].getAttribute('data-file') || '';
         if (v === f || v.slice(-(f.length + 1)) === '/' + f) { el = all[i]; break; }
+      }
+      if (!el) {
+        var td = document.getElementById('track-data');
+        if (td) {
+          try {
+            var list = JSON.parse(td.textContent);
+            for (var k = 0; k < list.length; k++) {
+              if (list[k].src.split('/').pop() === f) {
+                el = document.querySelector('.section[data-track="' + k + '"]');
+                break;
+              }
+            }
+          } catch (e2) {}
+        }
       }
       if (!el) return;
       if (Date.now() - userAt < 8000) return;
